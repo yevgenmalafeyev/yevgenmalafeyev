@@ -22,4 +22,4 @@ I stopped writing code by hand for a living in 2010 and started again in 2025, w
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/yevgen-malafeyev-64091421) · [SMISS](https://smissltd.com) · [Book a free 30-minute evaluation call](https://calendly.com/yevgen-malafeyev-smissltd/30min)
+[LinkedIn](https://www.linkedin.com/in/yevgenmalafeyev) · [SMISS](https://smissltd.com) · [Book a free 30-minute evaluation call](https://calendly.com/yevgen-malafeyev-smissltd/30min)
